@@ -1,0 +1,169 @@
+/* ^ Start Navbar Section  */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 70px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+  padding: 20px 0px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  z-index: 900;
+  transition: all 0.5s ease;
+}
+.navbar-brand img {
+  padding-left: 8px;
+  width: 60px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* ^ List Buttons  */
+.list-link button {
+  display: block;
+  margin: 10px 0px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: black;
+}
+
+/* ^ Sidebar Menu */
+.sidebar-menu-content {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100vh;
+  background-color: #000;
+  transition: left 0.5s ease;
+  z-index: 900;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sidebar-menu-top {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+.sidebar-menu-top li,
+.sidebar-menu-bottom {
+  cursor: pointer;
+  color: #fff;
+  transition: 0.3s;
+}
+
+/* ^ Share Icons */
+.share-icons {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+/* ^ After Click */
+.showSidebar {
+  left: 0;
+}
+.showNavbar {
+  left: 245px;
+}
+/* ^ End Navbar Section */
+/* ^ Start Main Section */
+/* Loading icon */
+.loading-screen {
+  position: fixed;
+  z-index: 999;
+}
+.loader {
+  color: #fff;
+  font-size: 10px;
+  width: 1em;
+  height: 1em;
+  border-radius: 50%;
+  position: relative;
+  text-indent: -9999em;
+  animation: mulShdSpin 1.3s infinite linear;
+  transform: translateZ(0);
+}
+@keyframes mulShdSpin {
+  0%,
+  100% {
+    box-shadow: 0 -3em 0 0.2em, 2em -2em 0 0em, 3em 0 0 -1em, 2em 2em 0 -1em,
+      0 3em 0 -1em, -2em 2em 0 -1em, -3em 0 0 -1em, -2em -2em 0 0;
+  }
+  12.5% {
+    box-shadow: 0 -3em 0 0, 2em -2em 0 0.2em, 3em 0 0 0, 2em 2em 0 -1em,
+      0 3em 0 -1em, -2em 2em 0 -1em, -3em 0 0 -1em, -2em -2em 0 -1em;
+  }
+  25% {
+    box-shadow: 0 -3em 0 -0.5em, 2em -2em 0 0, 3em 0 0 0.2em, 2em 2em 0 0,
+      0 3em 0 -1em, -2em 2em 0 -1em, -3em 0 0 -1em, -2em -2em 0 -1em;
+  }
+  37.5% {
+    box-shadow: 0 -3em 0 -1em, 2em -2em 0 -1em, 3em 0em 0 0, 2em 2em 0 0.2em,
+      0 3em 0 0em, -2em 2em 0 -1em, -3em 0em 0 -1em, -2em -2em 0 -1em;
+  }
+  50% {
+    box-shadow: 0 -3em 0 -1em, 2em -2em 0 -1em, 3em 0 0 -1em, 2em 2em 0 0em,
+      0 3em 0 0.2em, -2em 2em 0 0, -3em 0em 0 -1em, -2em -2em 0 -1em;
+  }
+  62.5% {
+    box-shadow: 0 -3em 0 -1em, 2em -2em 0 -1em, 3em 0 0 -1em, 2em 2em 0 -1em,
+      0 3em 0 0, -2em 2em 0 0.2em, -3em 0 0 0, -2em -2em 0 -1em;
+  }
+  75% {
+    box-shadow: 0em -3em 0 -1em, 2em -2em 0 -1em, 3em 0em 0 -1em, 2em 2em 0 -1em,
+      0 3em 0 -1em, -2em 2em 0 0, -3em 0em 0 0.2em, -2em -2em 0 0;
+  }
+  87.5% {
+    box-shadow: 0em -3em 0 0, 2em -2em 0 -1em, 3em 0 0 -1em, 2em 2em 0 -1em,
+      0 3em 0 -1em, -2em 2em 0 0, -3em 0em 0 0, -2em -2em 0 0.2em;
+  }
+}
+/* ^ Start Menu Card Section */
+.card-body{
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 10px;
+  transform: translateY(100%);
+  transition: all 0.5s ease;
+}
+.card{
+  border: unset;
+  overflow: hidden;
+  box-shadow: unset;
+  border-radius: 10px;
+}
+.card:hover .card-body{
+  transform: translate(0);
+}
+/* ^ Menu Card Details Section  */
+
+/* ^ Category Section  */
+/* ^ Area  Section  */
+.area-icon{
+  font-size: 65px;
+}
+/* ^ Form  Section  */
+.form-btn{
+ width: fit-content;
+}
+#conactForm input{
+  font-size: 18px;
+  font-weight: 400;
+  padding: 10px 15px;
+}
+.but{
+  width: 100%;
+  padding: 8px;
+  border: solid 1px #fff;
+  border-radius: 6px;
+  background-color: #000;
+  color: #fff;
+}
